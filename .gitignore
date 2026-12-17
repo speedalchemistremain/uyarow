@@ -1,0 +1,48 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# ---- Python 缓存 ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- 密钥与私密配置（绝不提交）----
+.env
+.env.*
+!.env.example
+*.key
+secrets.json
+reasonix.toml
+
+# ---- 原始数据（体积大 / 来源条款限制）----
+*.sql
+Matches.csv
+data/europe/
+data/case-library/raw/
+data/backups/
+
+# ---- 运行产物 ----
+*.log
+state/
+prediction_log*
+gate_status.json
+*.tmp
+
+# ---- 系统 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 运行产物（脚本执行时自动生成）
+prediction_log/
+__pycache__/
+
+# ---- 运行产物（脚本执行时自动生成·禁入库）----
+_pipe_calc_*.txt
+std_*.txt
+cn2en_online_cache.json
+*_cache.json
+prediction_log/
+data/tmp/_*.txt
